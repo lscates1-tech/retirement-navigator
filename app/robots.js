@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://nexthorizon.life/sitemap.xml',
+    sitemap: 'https://www.nexthorizon.life/sitemap.xml',
   };
 }

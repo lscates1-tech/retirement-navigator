@@ -82,7 +82,7 @@ export default async function InsightArticlePage({ params }) {
   const readingTime = estimateReadingTime(article.contentHtml);
   const { html: articleHtml, toc } = addHeadingAnchors(article.contentHtml);
 
-  const shareUrl = `https://nexthorizon.life/insights/${article.slug}`;
+  const shareUrl = `https://www.nexthorizon.life/insights/${article.slug}`;
 
   return (
     <main id="main-content">

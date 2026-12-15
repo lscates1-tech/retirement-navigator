@@ -1,7 +1,7 @@
 import { getPublishedDestinations, getCitiesRegions, getGuideHub } from '@/lib/notion';
 import { getInsightsArticles } from '@/lib/insights';
 
-const BASE_URL = 'https://nexthorizon.life';
+const BASE_URL = 'https://www.nexthorizon.life';
 
 // Same hub IDs used in app/guides/page.js — kept in sync there.
 const GUIDE_HUBS = [
