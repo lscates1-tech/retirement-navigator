@@ -89,6 +89,23 @@ export default async function GuideSubPage({ params }) {
             __html: subPage.html || '<p>This page is still being written.</p>',
           }}
         />
+        {category === 'international-tax-strategies' && (
+          <aside className={styles.related}>
+            <div className={styles.relatedLabel}>Related reading</div>
+            <ul>
+              <li>
+                <Link href="/insights/countries-that-dont-tax-your-us-retirement-income">
+                  Which Countries Don&apos;t Tax Your US Retirement Income
+                </Link>
+              </li>
+              <li>
+                <Link href="/guides/international-tax-strategies/treatment-by-country">
+                  Retirement Account Tax Treatment by Country
+                </Link>
+              </li>
+            </ul>
+          </aside>
+        )}
         <Link href="/guides" className={styles.backLink}>← Back to Guides</Link>
       </div>
       <Footer />

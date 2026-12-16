@@ -194,3 +194,34 @@
     background: #EFEAE0;
   }
 }
+
+.related {
+  margin: 40px 0 24px;
+  padding: 20px 24px;
+  border: 1px solid #E4E0D6;
+  border-radius: 10px;
+  background: #FAF8F3;
+}
+
+.relatedLabel {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted-label);
+  margin-bottom: 10px;
+}
+
+.related ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.related li {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.related a {
+  color: #2B2A52;
+}
